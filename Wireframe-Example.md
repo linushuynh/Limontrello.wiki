@@ -6,3 +6,5 @@
 
 <img width="1201" alt="loginWireframe" src="https://user-images.githubusercontent.com/109188075/208726656-4cbc180f-54c7-4142-80a5-dca5c59afde8.png">
 Signup is same shape as login
+
+<img width="1188" alt="CardDetailWireframe" src="https://user-images.githubusercontent.com/109188075/208728532-ae477a7a-952a-44a7-90fd-51fdd658200c.png">
