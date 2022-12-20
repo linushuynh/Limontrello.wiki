@@ -1,1 +1,1 @@
-<img width="877" alt="Limontrello-DBSchema1 0" src="https://user-images.githubusercontent.com/109188075/208589229-c1105373-3712-4b27-8a41-75c4552fb88f.png">
+<img width="861" alt="Limontrello-DB-Schema-1 1" src="https://user-images.githubusercontent.com/109188075/208773642-562b6105-21b8-4911-869b-d48e362cc1e0.png">
