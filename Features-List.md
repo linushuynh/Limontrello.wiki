@@ -15,3 +15,9 @@
 * The owner of a board can add other users as members of their board
 * Members can edit the board
 * The members list can be edited or all the members can be removed by the owner
+
+## BONUS: Embed attachments to cards
+* File upload with AWS
+
+## BONUS: Changing theme color/ background
+* Give users the option to change the color of the background and theme in a menu
