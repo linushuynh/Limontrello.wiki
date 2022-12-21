@@ -1,4 +1,4 @@
-`
+```> 
 {
    session: { 
          user: {
@@ -9,4 +9,3 @@
    selectedBoard: {...},
    selectedCard: {...}
 }
-`
