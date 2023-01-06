@@ -6,6 +6,9 @@
             boards: [...]
          }
    },
-   selectedBoard: {...},
-   selectedCard: {...}
+   boards: {
+      selectedBoard: {...},
+      savedBoards: {...}
+   }
+
 }
